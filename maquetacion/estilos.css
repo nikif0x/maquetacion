@@ -722,6 +722,45 @@ footer{
     margin-bottom: auto;
 }
 
+/* ---------- Apartado de adoptar a un animal ---------- */
+
+.adopcion {
+    background-color: var(--clr-resaltado2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--esp-gap-Titulos);
+    border-bottom: 4px solid var(--clr-detalles);
+    margin: 0 auto var(--esp-gap-Titulos);
+}
+
+.fotosAdopcion {
+    width: 100%;
+}
+
+.infoAdopcion {
+    text-align: left;
+    gap: var(--esp-gap);
+}
+
+.infoAdopcion h1 {
+    text-align: center;
+}
+
+.botonAdopcion {
+    text-align: center;
+    margin-top: 6%;
+}
+
+.adopcionRequisitos {
+    background-color: var(--clr-primario);
+    text-align: left;
+    margin: 0 0 var(--esp-gap-Titulos);
+    padding: 60px var(--mrg-lft);
+    padding-right: 30%;
+    gap: var(--esp-gap-Titulos);
+}
+
 /* ---------- Filtros ---------- */
 
 .filtros-contenedor{
