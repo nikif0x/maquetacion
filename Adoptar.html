@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#BE7EB5">
+    <meta name="description" content="Conocé a los animalitos que buscan hogar en Ángeles de Cuatro Patitas, Magdalena, Buenos Aires.">
+
+    <title>Adoptar - Ángeles De Cuatro Patitas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Solway:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+
+    <!-- =================================
+                         HEADER 
+          ==================================== -->
+
+    <header>
+
+        <nav>
+            <ul>
+                <li><a href="PaginaPrincipal.html">Inicio</a></li>
+                <li><a href="SobreNosotros.html">Sobre Nosotros</a></li>
+                <li><a href="donar.html">Donar</a></li>
+            </ul>
+        </nav>
+
+        <a href="">
+            <img src="img/logo1.png" alt="Logo">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="Reportar.html">Reportar</a></li>
+                <li><a href="voluntariado.html">Voluntariado</a></li>
+                <li><a href="Adoptar.html" class="boton1">Adoptar</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="adoptar-main">
+
+            <!-- =================================
+                            TITULO
+              ==================================== -->
+
+            <div class="titulo-adopcion">
+                <h1 class="reveal-fade-up">Cambiá la vida de una patita</h1>
+                <p class="resaltado2 adopcion-intro reveal-fade-up">Filtrá por especie, edad, sexo o tamaño para encontrar al compañero que mejor se adapte a tu hogar.</p>
+            </div>
+
+        <!-- =================================
+                            FILTROS 
+              ==================================== -->
+        <div class="filtros-contenedor">
+            <form id="filtros" class="filtros reveal-slide-left" aria-label="Filtros de adopción">
+
+                <fieldset class="filtro-grupo">
+                    <legend>Especie</legend>
+                    <div class="filtro-opciones">
+                        <label class="filtro-opcion"><input type="radio" name="especie" value="" checked><span>Todos</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="especie" value="perro"><span>Perro</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="especie" value="gato"><span>Gato</span></label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="filtro-grupo">
+                    <legend>Edad</legend>
+                    <div class="filtro-opciones">
+                        <label class="filtro-opcion"><input type="radio" name="edad" value="" checked><span>Todas</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="edad" value="cachorro"><span>Cachorro</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="edad" value="adulto"><span>Adulto</span></label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="filtro-grupo">
+                    <legend>Sexo</legend>
+                    <div class="filtro-opciones">
+                        <label class="filtro-opcion"><input type="radio" name="sexo" value="" checked><span>Todos</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="sexo" value="hembra"><span>Hembra</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="sexo" value="macho"><span>Macho</span></label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="filtro-grupo">
+                    <legend>Tamaño</legend>
+                    <div class="filtro-opciones">
+                        <label class="filtro-opcion"><input type="radio" name="tamano" value="" checked><span>Todos</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="tamano" value="chiquito"><span>Chiquito</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="tamano" value="mediano"><span>Mediano</span></label>
+                        <label class="filtro-opcion"><input type="radio" name="tamano" value="grande"><span>Grande</span></label>
+                    </div>
+                </fieldset>
+
+                <div class="filtros-pie">
+                    <p class="filtros-contador" id="contador" role="status" aria-live="polite"></p>
+                    <button type="reset" class="boton1 filtros-limpiar">Limpiar filtros</button>
+                </div>
+
+            </form>
+        </div>
+
+        <section class="adopcion">
+
+            <!-- =================================
+                            TARJETAS 
+              ==================================== -->
+
+            <div class="grilla-adopcion reveal-fade-up" id="grilla">
+
+                <article class="tarjeta-adopcion" data-especie="gato" data-edad="adulto" data-sexo="hembra" data-tamano="mediano">
+                    <img src="img/camila.jpg" alt="Camila, gata adulta">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Camila</h3>
+                        <p>Apareció sola en una cuadra y hoy busca una familia que la cuide.</p>
+                        <ul class="etiquetas">
+                            <li>Gato</li><li>Adulta</li><li>Hembra</li><li>Mediana</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="adulto" data-sexo="macho" data-tamano="mediano">
+                    <img src="img/mustafa.jpg" alt="Mustafa, perro adulto">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Mustafa</h3>
+                        <p>Mustafa aprendió a confiar de nuevo y ahora busca un hogar</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Adulto</li><li>Macho</li><li>Mediano</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="adulto" data-sexo="macho" data-tamano="grande">
+                    <img src="img/osito.jpg" alt="Osito, perro adulto">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Osito</h3>
+                        <p>Llegó al refugio en 2021. Tiene 8 años, es grandote, mimoso y le encanta la compañía.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Adulto</li><li>Macho</li><li>Grande</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="adulto" data-sexo="macho" data-tamano="grande">
+                    <img src="img/julian.jpg" alt="Julián, perro adulto">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Julián</h3>
+                        <p>Fue abandonado en un campo y hoy sueña con una segunda oportunidad.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Adulto</li><li>Macho</li><li>Grande</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="adulto" data-sexo="hembra" data-tamano="grande">
+                    <img src="img/pety.png" alt="Pety, perra adulta">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Pety</h3>
+                        <p>Muy energética, juguetona y se lleva bien con otros perros.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Adulto</li><li>Hembra</li><li>Grande</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="cachorro" data-sexo="macho" data-tamano="chiquito">
+                    <img src="img/shrek.jpg" alt="Shrek, perro cachorro">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Shrek</h3>
+                        <p>Muy cariñoso y juguetón, necesita un hogar lleno de amor.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Cachorro</li><li>Macho</li><li>Chiquito</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="adulto" data-sexo="hembra" data-tamano="mediano">
+                    <img src="img/negra.png" alt="Negra, perra adulta">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Negra</h3>
+                        <p>Luego de un terrible accidente, está lista para comenzar una nueva etapa de su vida.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Adulto</li><li>Hembra</li><li>Mediana</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="cachorro" data-sexo="macho" data-tamano="mediano">
+                    <img src="img/tom.png" alt="Tom, perro cachorro">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Tom</h3>
+                        <p>Muy cariñoso y juguetón, listo para empezar una nueva etapa en un nuevo hogar.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Cachorro</li><li>Macho</li><li>Mediano</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <article class="tarjeta-adopcion" data-especie="perro" data-edad="adulto" data-sexo="macho" data-tamano="grande">
+                    <img src="img/jack.png" alt="Jack, perro adulto">
+                    <div class="tarjeta-cuerpo">
+                        <h3 class="resaltado2">Jack</h3>
+                        <p>Desde 2025 espera un nuevo hogar y una familia que le brinde el amor y la atención que merece.</p>
+                        <ul class="etiquetas">
+                            <li>Perro</li><li>Adulto</li><li>Macho</li><li>Grande</li>
+                        </ul>
+                    </div>
+                    <a class="botonAdoptar" href="Adopcion.html">¡Adoptame!</a>
+                </article>
+
+                <div class="indice-adopcion reveal-slide-left">
+                <a href="Adoptar.html" class="boton3">1</a>
+                <a href="Adoptar-2.html" class="boton3">2</a>
+                <a href="Adoptar-3.html" class="boton3">3</a>
+                <a href="Adoptar-4.html" class="boton3">4</a>
+            </div>
+            </div>
+
+            <div class="sin-resultados" id="sinResultados" hidden>
+                <h3 class="resaltado2">No encontramos animalitos con esa combinación</h3>
+                <p>Probá quitando algún filtro para ver más opciones.</p>
+            </div>
+            
+
+        </section>
+
+            
+    </main>
+
+    <!-- ======================= 
+                FOOTER 
+        ======================== -->
+
+    <footer>
+
+        <section class="infoFooter">
+
+            <div class="infoAdopcionFooter">
+
+                <h3 class="resaltado3">Recibí info de adopciones</h3>
+
+                <form action="/enviar-correo" method="post">
+                    <label for="email" class="resaltado3">Email:</label>
+                    <input type="email" name="email" id="email" placeholder="Escribí tu email" autocomplete="email">
+                    <span class="campo-error" id="error-email"></span>
+                </form>
+
+            </div>
+
+            <div class="contactoFooter">
+
+                <h3 class="resaltado3">Contacto</h3>
+
+                <div class="redes">
+                    <a href="https://www.instagram.com/angeles.de.4.patitas/">
+                        <img src="img/Instagram2.png" alt="Instagram">
+                    </a>
+
+                    <a href="https://www.facebook.com/angelesdecuatro.patitas.1">
+                        <img src="img/Facebook2.png" alt="Facebook">
+                    </a>
+
+                    <a href="mailto:Angelesde4patitas.mgd@gmail.com">
+                        <img src="img/Mail.png" alt="Mail">
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="headerdelFooter">
+
+                <a href="SobreNosotros.html" class="resaltado3">Sobre Nosotros</a>
+                <a href="donar.html" class="resaltado3">Donar</a>
+                <a href="Reportar.html" class="resaltado3">Reportar</a>
+                <a href="voluntariado.html" class="resaltado3">Voluntariado</a>
+                <a href="Adoptar.html" class="resaltado3">Adoptar</a>
+
+            </div>
+
+        </section>
+
+        <img src="img/logo2.png" alt="Logo">
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="filtros.js"></script>
+
+</body>
+</html>
